@@ -1,0 +1,541 @@
+/* ==================================
+   LARGE LAPTOPS
+================================== */
+
+@media (max-width:1400px){
+
+.hero h1{
+max-width:12ch;
+}
+
+.hero-globe{
+width:700px;
+height:700px;
+right:-250px;
+}
+
+}
+
+/* ==================================
+   DESKTOP
+================================== */
+
+@media (max-width:1200px){
+
+.prototype-grid{
+grid-template-columns:1fr;
+}
+
+.footer-main{
+grid-template-columns:
+1fr
+1fr;
+}
+
+.hero-search{
+grid-template-columns:
+1fr
+160px
+160px
+180px;
+}
+
+.newsletter-box{
+padding:50px;
+}
+
+}
+
+/* ==================================
+   TABLETS
+================================== */
+
+@media (max-width:1024px){
+
+.site-header__inner{
+gap:20px;
+}
+
+.nav{
+gap:20px;
+}
+
+.hero{
+padding:90px 0 60px;
+}
+
+.hero h1{
+font-size:72px;
+}
+
+.hero h2{
+font-size:78px;
+}
+
+.hero-search{
+
+grid-template-columns:
+1fr
+1fr;
+
+border-radius:30px;
+
+}
+
+.hero-search button{
+height:56px;
+}
+
+.phase-grid{
+grid-template-columns:1fr;
+}
+
+.newsletter-box{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.section-head{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.prototype-mini{
+grid-template-columns:1fr;
+}
+
+.prototype-mini img{
+width:100%;
+height:220px;
+}
+
+}
+
+/* ==================================
+   MOBILE NAVIGATION
+================================== */
+
+@media (max-width:768px){
+
+.mobile-toggle{
+display:block;
+}
+
+.nav{
+
+position:absolute;
+
+top:84px;
+left:0;
+right:0;
+
+background:#fff;
+
+padding:20px;
+
+display:none;
+
+flex-direction:column;
+
+align-items:flex-start;
+
+box-shadow:
+0 10px 40px rgba(0,0,0,.08);
+
+}
+
+.nav.open{
+display:flex;
+}
+
+.header-actions{
+display:none;
+}
+
+.site-header__inner{
+height:72px;
+}
+
+}
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width:768px){
+
+.hero{
+padding-top:60px;
+}
+
+.hero-globe{
+
+width:500px;
+height:500px;
+
+right:-200px;
+top:-100px;
+
+}
+
+.hero h1{
+
+font-size:48px;
+line-height:.95;
+
+}
+
+.hero h2{
+
+font-size:54px;
+line-height:.95;
+
+}
+
+.hero-caption{
+font-size:16px;
+}
+
+.hero-search{
+
+grid-template-columns:1fr;
+
+padding:16px;
+
+border-radius:28px;
+
+}
+
+.hero-search input,
+.hero-search select,
+.hero-search button{
+width:100%;
+}
+
+.section-head h2{
+font-size:38px;
+}
+
+.faq h2{
+font-size:38px;
+}
+
+.newsletter-box h2{
+font-size:38px;
+}
+
+.prototype-main h3{
+font-size:30px;
+}
+
+.phase-card{
+padding:30px;
+}
+
+.newsletter-form{
+
+width:100%;
+
+flex-direction:column;
+
+}
+
+.newsletter-form input{
+width:100%;
+}
+
+.footer-main{
+grid-template-columns:1fr;
+}
+
+.footer-bottom .container{
+flex-direction:column;
+align-items:flex-start;
+}
+
+}
+
+/* ==================================
+   SMALL MOBILE
+================================== */
+
+@media (max-width:480px){
+
+.container{
+width:94%;
+}
+
+.hero{
+
+padding-top:40px;
+padding-bottom:40px;
+
+}
+
+.hero h1{
+font-size:38px;
+}
+
+.hero h2{
+font-size:42px;
+}
+
+.hero-caption{
+font-size:14px;
+}
+
+.hero-scroll{
+margin-top:30px;
+}
+
+.phase-card{
+padding:24px;
+}
+
+.phase-card h3{
+font-size:20px;
+}
+
+.prototype-main img{
+height:260px;
+}
+
+.prototype-body{
+padding:22px;
+}
+
+.prototype-main h3{
+font-size:24px;
+}
+
+.faq-item button{
+padding:18px;
+font-size:14px;
+}
+
+.newsletter-box{
+padding:30px;
+border-radius:24px;
+}
+
+.newsletter-box h2{
+font-size:30px;
+}
+
+.footer{
+padding-top:50px;
+}
+
+}
+
+/* ==================================
+   REVIEWER PORTAL
+================================== */
+
+@media (max-width:1024px){
+
+.reviewer-shell{
+grid-template-columns:1fr;
+}
+
+.reviewer-sidebar{
+display:none;
+}
+
+.review-grid{
+grid-template-columns:1fr;
+}
+
+.review-thread-layout{
+grid-template-columns:1fr;
+}
+
+.queue-layout{
+grid-template-columns:1fr;
+}
+
+}
+
+/* ==================================
+   BUILDER
+================================== */
+
+@media (max-width:1200px){
+
+.tools-grid{
+
+grid-template-columns:
+240px
+1fr;
+
+}
+
+.tool-right{
+display:none;
+}
+
+}
+
+@media (max-width:768px){
+
+.tools-grid{
+grid-template-columns:1fr;
+}
+
+.tool-aside{
+display:none;
+}
+
+.tool-toolbar{
+overflow-x:auto;
+}
+
+.tool-workspace__header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.tool-canvas{
+padding:20px;
+}
+
+}
+
+/* ==================================
+   SUBMISSION FLOW
+================================== */
+
+@media (max-width:1024px){
+
+.submission-board{
+
+grid-template-columns:1fr;
+
+}
+
+.submission-board__panel{
+display:none;
+}
+
+}
+
+@media (max-width:768px){
+
+.submission-flow{
+padding:30px;
+}
+
+.submission-step h1{
+font-size:34px;
+}
+
+}
+
+/* ==================================
+   THEORY PAGE
+================================== */
+
+@media (max-width:1024px){
+
+.theory-grid{
+grid-template-columns:1fr;
+}
+
+.outcome-grid{
+grid-template-columns:1fr;
+}
+
+.project-hero__media-wrap{
+grid-template-columns:1fr;
+}
+
+}
+
+@media (max-width:768px){
+
+.project-hero__card{
+padding:24px;
+}
+
+.project-hero__card h1{
+font-size:34px;
+}
+
+.intro-lead{
+font-size:20px;
+}
+
+}
+
+/* ==================================
+   TOOLS PAGE
+================================== */
+
+@media (max-width:1024px){
+
+.tool-grid{
+grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media (max-width:768px){
+
+.tool-grid{
+grid-template-columns:1fr;
+}
+
+.tools-launch{
+grid-template-columns:1fr;
+}
+
+}
+
+/* ==================================
+   LOGIN PAGE
+================================== */
+
+@media (max-width:1024px){
+
+.auth-shell{
+grid-template-columns:1fr;
+}
+
+.auth-panel--story{
+display:none;
+}
+
+}
+
+@media (max-width:768px){
+
+.auth-card{
+padding:30px;
+}
+
+}
+
+/* ==================================
+   UTILITY
+================================== */
+
+.hide-mobile{
+display:block;
+}
+
+.show-mobile{
+display:none;
+}
+
+@media (max-width:768px){
+
+.hide-mobile{
+display:none;
+}
+
+.show-mobile{
+display:block;
+}
+
+}

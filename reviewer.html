@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reviewer Portal - Innovation Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page reviewer-page" data-page="reviewer-portal">
+    <p class="page-caption" data-review-caption>Body</p>
+
+    <header class="reviewer-topbar">
+      <div class="reviewer-topbar__brand">
+        <strong>INNOVATION ARCHIVE</strong>
+        <span>Reviewer Portal</span>
+      </div>
+      <div class="reviewer-topbar__actions">
+        <input type="search" placeholder="Search submissions..." aria-label="Search submissions">
+        <button type="button" class="reviewer-icon">Bell</button>
+        <img src="https://source.unsplash.com/featured/80x80/?portrait,man,professional&sig=24" alt="Reviewer" class="reviewer-avatar">
+      </div>
+    </header>
+
+    <main class="reviewer-shell">
+      <aside class="reviewer-sidebar">
+        <nav class="reviewer-nav" aria-label="Reviewer sections">
+          <button class="is-active" type="button" data-review-view="body">Dashboard</button>
+          <button type="button" data-review-view="comments">Reviews</button>
+          <button type="button" data-review-view="files">Files</button>
+          <button type="button" data-review-view="help">Help</button>
+          <button type="button" data-review-view="queue">Queue</button>
+          <button type="button" data-review-view="thread">Thread</button>
+        </nav>
+        <div class="reviewer-sidebar__footer">
+          <a href="submission.html?step=1">New Submission</a>
+          <a href="index.html">Settings</a>
+        </div>
+      </aside>
+
+      <section class="reviewer-content">
+        <section class="review-view is-active" data-review-panel="body">
+          <div class="review-view__hero">
+            <div class="review-badge">In Review</div>
+            <div class="review-id">ID: ARC-2024-089</div>
+            <h1>Example Project v1</h1>
+            <p>Modular architectural layout for next-generation research hubs. Project submitted for final technical validation and safety compliance audit.</p>
+            <div class="review-metrics">
+              <div><span>Submission Date</span><strong>Oct 12, 2024</strong></div>
+              <div><span>Review Cycle</span><strong>Phase 03 of 04</strong></div>
+            </div>
+          </div>
+
+          <div class="review-timeline">
+            <div class="review-section-title">Master Process Timeline</div>
+            <div class="timeline-line">
+              <div class="timeline-step is-done">Intiation</div>
+              <div class="timeline-step is-done">Concept Audit</div>
+              <div class="timeline-step is-active">Expert Review</div>
+              <div class="timeline-step">Final Approval</div>
+            </div>
+          </div>
+
+          <div class="review-grid">
+            <article class="review-card">
+              <div class="review-card__header">
+                <span class="review-section-title">Review Milestone Log</span>
+              </div>
+              <div class="review-log">
+                <div class="review-log__item is-success">
+                  <strong>SI for diffusion</strong>
+                  <p>External engineering audit completed by Nexus Systems. Load bearing capacity exceeds requirements by 14%.</p>
+                </div>
+                <div class="review-log__item is-warning">
+                  <strong>Compliance Query</strong>
+                  <p>Carbon composite shell specifications require secondary fire-retardant certification from European standard ISO-901.</p>
+                </div>
+                <div class="review-log__item">
+                  <strong>Initial Project Upload</strong>
+                  <p>Source assets and BIM models uploaded to Project Alpha secure repository.</p>
+                </div>
+              </div>
+            </article>
+            <aside class="review-sidebar-panel">
+              <div class="review-preview" style="min-height:180px; background:url('https://source.unsplash.com/featured/900x600/?architecture,workspace,planning,editorial&sig=41') center/cover no-repeat; border-radius:14px;"></div>
+              <div class="review-stakeholders">
+                <div class="review-section-title">Active Stakeholders</div>
+                <div class="stakeholder">Marcus Thorne <span>Lead Reviewer</span></div>
+                <div class="stakeholder">Elena Rossi <span>Review Board</span></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="review-view" data-review-panel="comments">
+          <div class="review-thread-layout">
+            <div class="review-thread-layout__main">
+              <div class="review-view__hero review-view__hero--tight">
+              <div class="review-badge">Active Review</div>
+              <div class="review-id">Submission #ARCH-2024-089</div>
+              <h1>Biophilic Urban Center Concept</h1>
+              <div class="review-user">Elena Vance <span>Senior Architect &middot; 2 Hours Ago</span></div>
+                <div class="review-image" style="min-height:240px; background:url('https://source.unsplash.com/featured/1200x800/?urban-building,skyline,glass-architecture&sig=42') center/cover no-repeat; border-radius:14px;"></div>
+                <p>The proposed concept integrates advanced hydroponic systems into the building's structural lattice. By utilizing a modular steel frame, we allow for the organic growth of native flora while maintaining structural integrity for 80+ floors.</p>
+                <p>This iteration focuses on the solar gain reduction through dynamic shading elements that mimic the behavior of sunflower petals.</p>
+              </div>
+              <div class="review-metrics review-metrics--grid">
+                <div><span>Specifications</span><strong>Carbon Footprint -42%</strong></div>
+                <div><span>Status</span><strong>Reviewing Phase II</strong></div>
+              </div>
+            </div>
+            <aside class="review-thread-panel">
+              <div class="review-thread-panel__header">
+                <strong>Review Thread</strong>
+                <span>12 Active Comments &middot; 3 Resolved</span>
+              </div>
+              <div class="review-thread-list">
+                <article class="comment-card">
+                  <strong>Marcus Thorne</strong>
+                  <p>The structure lattice near the 4th floor looks a bit thin. Have we accounted for the increased wind shear stress at that height?</p>
+                </article>
+                <article class="comment-card comment-card--reply">
+                  <strong>Elena Vance</strong>
+                  <p>Good catch. We have integrated a cross-bracing system hidden within the planter modules that should redistribute the shear.</p>
+                </article>
+                <article class="comment-card comment-card--bot">
+                  <strong>Sustainability Bot</strong>
+                  <p>Impact Threshold Alert</p>
+                </article>
+              </div>
+              <form class="comment-composer" data-review-comment-form>
+                <textarea placeholder="Type your feedback or mention @someone..."></textarea>
+                <button class="btn btn--accent" type="submit">Post Review</button>
+              </form>
+            </aside>
+          </div>
+        </section>
+
+        <section class="review-view" data-review-panel="files">
+          <div class="review-view__hero review-view__hero--files">
+            <div class="review-badge">Files</div>
+            <h1>FILE REPOSITORY</h1>
+            <p>Manage your architectural blueprints, technical specifications, and media assets within the high performance ecosystem.</p>
+            <div class="review-toolbar">
+              <button class="is-active" type="button" data-view-mode="grid">Grid</button>
+              <button type="button" data-view-mode="list">List</button>
+            </div>
+          </div>
+          <div class="file-stats">
+            <div class="file-stat"><span>Storage Usage</span><strong>4.8 GB / 10 GB</strong></div>
+            <div class="file-stat"><span>Text Documents</span><strong>12</strong></div>
+            <div class="file-stat"><span>Media Assets</span><strong>32</strong></div>
+          </div>
+          <div class="file-table" data-file-table>
+            <div class="file-row file-row--head">
+              <span>Name & Type</span><span>File Size</span><span>Last Modified</span><span>Action</span>
+            </div>
+            <div class="file-row"><strong>structural_blueprint_v4.txt</strong><span>2.4 MB</span><span>Oct 12, 2023</span><button type="button">View File</button></div>
+            <div class="file-row"><strong>site_render_final_4k.mp4</strong><span>842.0 MB</span><span>Oct 11, 2023</span><button type="button">View File</button></div>
+            <div class="file-row"><strong>client_briefing_notes.txt</strong><span>124 KB</span><span>Oct 09, 2023</span><button type="button">View File</button></div>
+            <div class="file-row"><strong>hardware_spec_photo.jpg</strong><span>12.5 MB</span><span>Oct 05, 2023</span><button type="button">View File</button></div>
+            <div class="file-row"><strong>project_config.json</strong><span>4.2 KB</span><span>Oct 02, 2023</span><button type="button">View File</button></div>
+          </div>
+        </section>
+
+        <section class="review-view" data-review-panel="help">
+          <div class="review-view__hero review-view__hero--tight">
+            <div class="review-badge">Help &amp; FAQ</div>
+            <h1>How can we help?</h1>
+            <p>Find articles, tutorials, and documentation for the Project Alpha ecosystem. Professional support is just a click away.</p>
+          </div>
+          <div class="help-grid">
+            <article class="help-card"><strong>Getting Started</strong><p>New to Neon Architect? Start here for the basics.</p></article>
+            <article class="help-card"><strong>Workflows</strong><p>Optimize your submission and review pipelines.</p></article>
+            <article class="help-card"><strong>Permissions</strong><p>Managing team access and security protocols.</p></article>
+          </div>
+          <div class="faq-layout">
+            <div class="faq-stack">
+              <div class="faq-head">Review Process FAQ</div>
+              <div class="review-accordion" data-accordion>
+                <button class="review-accordion__item is-open" type="button">How long does the initial review take?</button>
+                <div class="review-accordion__panel">The standard review window is 3-5 business days. For premium tier projects, this is expedited to 24 hours.</div>
+                <button class="review-accordion__item" type="button">Can I resubmit a project after a rejection?</button>
+                <div class="review-accordion__panel">Yes. You can resubmit after addressing the review notes and attaching revised documentation.</div>
+                <button class="review-accordion__item" type="button">Who are the reviewers on Project Alpha?</button>
+                <div class="review-accordion__panel">Reviewers are a rotating panel of architects, engineers, and systems researchers.</div>
+                <button class="review-accordion__item" type="button">What file formats are supported for technical diagrams?</button>
+                <div class="review-accordion__panel">PDF, PNG, SVG, DOCX, and MP4 preview links are supported.</div>
+                <button class="review-accordion__item" type="button">Is there a limit to the number of revisions allowed?</button>
+                <div class="review-accordion__panel">There is no fixed cap, but each revision must address prior feedback to stay active.</div>
+              </div>
+            </div>
+            <aside class="help-card help-card--support">
+              <strong>Still stuck?</strong>
+              <p>Our expert support team is available 24/7 to help with technical implementation and architectural roadblocks.</p>
+              <button class="btn btn--accent" type="button">Contact Support</button>
+              <button class="btn btn--ghost" type="button">Create Support Ticket</button>
+            </aside>
+          </div>
+        </section>
+
+        <section class="review-view" data-review-panel="queue">
+          <div class="review-view__hero review-view__hero--tight">
+            <div class="review-badge">Queue</div>
+            <h1>Review Queue</h1>
+            <p>Manage and evaluate pending project submissions.</p>
+            <div class="queue-filters">
+              <button class="queue-filter">Urgency: All</button>
+              <button class="queue-filter">Category: All</button>
+            </div>
+          </div>
+          <div class="queue-layout">
+            <div class="queue-list">
+              <article class="queue-item is-active">
+                <div>
+                  <div class="queue-meta">AI / ML &middot; 2 hours ago</div>
+                  <h3>Neural Lattice Optimization Framework</h3>
+                  <p>Dr. Elena Rostova</p>
+                </div>
+                <button type="button" data-go-thread>Review</button>
+              </article>
+              <article class="queue-item">
+                <div>
+                  <div class="queue-meta">Quantum &middot; 1 day ago</div>
+                  <h3>Superconducting Qubit Scalability Model</h3>
+                  <p>Marcus Vance</p>
+                </div>
+                <button type="button" data-go-thread>Review</button>
+              </article>
+              <article class="queue-item">
+                <div>
+                  <div class="queue-meta">Biotech &middot; 2 days ago</div>
+                  <h3>Synthetic Enzyme Pathway Design</h3>
+                  <p>Sarah Wei</p>
+                </div>
+              </article>
+            </div>
+            <aside class="queue-aside">
+              <div class="help-card">
+                <strong>Queue Overview</strong>
+                <h2>14</h2>
+                <p>Pending</p>
+              </div>
+              <div class="help-card help-card--notice">
+                <strong>System Notice</strong>
+                <p>The new reviewer guidelines is now live. Please read through it before evaluating new submissions.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="review-view" data-review-panel="thread">
+          <div class="review-thread-layout review-thread-layout--wide">
+            <div class="review-thread-layout__main">
+              <div class="review-view__hero review-view__hero--tight">
+              <div class="review-badge">Active Review</div>
+              <div class="review-id">Submission #ARCH-2024-089</div>
+              <h1>Biophilic Urban Center Concept</h1>
+              <div class="review-user">Elena Vance <span>Senior Architect &middot; 2 Hours Ago</span></div>
+                <div class="review-image" style="min-height:240px; background:url('https://source.unsplash.com/featured/1200x800/?biophilic,architecture,plants,green-wall&sig=43') center/cover no-repeat; border-radius:14px;"></div>
+                <p>The proposed concept integrates advanced hydroponic systems into the building's structural lattice.</p>
+              </div>
+              <div class="review-metrics review-metrics--grid">
+                <div><span>Specifications</span><strong>Carbon Footprint -42%</strong></div>
+                <div><span>Status</span><strong>Reviewing Phase II</strong></div>
+              </div>
+            </div>
+            <aside class="review-thread-panel">
+              <div class="review-thread-panel__header">
+                <strong>Review Thread</strong>
+                <span>12 Active Comments &middot; 3 Resolved</span>
+              </div>
+              <div class="review-thread-list">
+                <article class="comment-card">
+                  <strong>Marcus Thorne</strong>
+                  <p>The structure lattice near the 4th floor looks a bit thin.</p>
+                </article>
+                <article class="comment-card comment-card--reply">
+                  <strong>Elena Vance</strong>
+                  <p>We have integrated a cross-bracing system hidden within the planter modules.</p>
+                </article>
+              </div>
+              <form class="comment-composer" data-review-thread-form>
+                <textarea placeholder="Type your feedback or mention @someone..."></textarea>
+                <button class="btn btn--accent" type="submit">Post Review</button>
+              </form>
+            </aside>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>

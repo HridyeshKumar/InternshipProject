@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Transcription Sidebar - Innovation Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page tools-page" data-page="tool-transcription">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="tools.html">INNOVATION ARCHIVE</a>
+        <nav class="nav" aria-label="Primary">
+          <a href="builder-review.html">Editor</a>
+          <a class="is-active" href="builder-transcription.html">Library</a>
+          <a href="builder-refined.html">Collaborators</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn--accent" href="tools.html">Submit</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="tools-grid">
+      <aside class="tool-aside">
+        <div class="tool-brand">PROJECT NAME</div>
+        <div class="tool-project">Homepage Draft v2</div>
+        <ul class="tool-sidebar-nav">
+          <li class="is-active">Make</li>
+          <li>Timeline</li>
+          <li>Files</li>
+          <li>Versions</li>
+        </ul>
+        <button class="btn btn--accent" type="button" style="margin: 18px;">Add Collaborator</button>
+        <div class="tool-collaborator">
+          <img src="https://source.unsplash.com/featured/80x80/?portrait,woman,professional&sig=12" alt="Sarah Chen portrait">
+          <div class="tool-collaborator__meta">
+            <strong>Sarah Chen</strong>
+            <span>Project Owner</span>
+          </div>
+        </div>
+        <div class="tool-collaborator">
+          <img src="https://source.unsplash.com/featured/80x80/?portrait,man,professional&sig=32" alt="Marcus Thorne portrait">
+          <div class="tool-collaborator__meta">
+            <strong>Sarah Chen</strong>
+            <span>Project Owner</span>
+          </div>
+        </div>
+      </aside>
+
+      <section class="tool-main">
+        <div class="tool-workspace__header">
+          <div>
+            <div class="tool-workspace__eyebrow">Active Canvas</div>
+            <h1 class="tool-workspace__title">Homepage Draft v2</h1>
+          </div>
+          <div class="tool-switch">
+            <button class="is-active" type="button" data-tool-page="editor">Editor</button>
+            <button type="button" data-tool-page="library">Library</button>
+            <button type="button" data-tool-page="collaborators">Collaborators</button>
+          </div>
+        </div>
+
+        <div class="tool-canvas">
+          <div>
+            <h2 style="font-size: clamp(40px, 5vw, 72px); line-height: 0.95; margin: 0 0 18px; max-width: 10ch;">The Future of Social Innovation.</h2>
+            <div style="width: 72px; height: 3px; background: #768100; margin: 28px 0 42px;"></div>
+            <div style="display:grid; grid-template-columns: 120px minmax(0, 1fr); gap: 28px; align-items:start;">
+              <div style="font-size: 10px; letter-spacing: 0.28em; color:#b2b2b2; text-transform:uppercase;">Context - 01</div>
+              <div style="font-size: 15px; line-height: 1.7; color:#666;">
+                We are entering a new era where <span style="text-decoration: line-through; color:#c9c9c9;">technology and empathy</span> <mark style="background:#d5fb00;">collaborative intelligence and human empathy</mark> converge.
+              </div>
+            </div>
+          </div>
+          <div class="tool-panel">
+            <div class="tool-section-title">Recording Context</div>
+            <h3>Audio-to-Section</h3>
+            <div class="tool-card__meta">
+              <button class="tool-action" type="button" data-record-btn>Record Live</button>
+              <label class="tool-action" style="display:inline-flex; align-items:center; cursor:pointer;">
+                Upload File
+                <input type="file" data-transcript-upload hidden>
+              </label>
+            </div>
+            <div style="margin-top:16px; display:flex; align-items:center; justify-content:space-between;">
+              <span class="tool-live" data-transcription-status>Paused</span>
+              <span class="tool-timer" data-record-timer>00:00</span>
+            </div>
+            <div class="tool-upload-list" data-upload-list>
+              <p class="tool-upload-empty">No files uploaded yet.</p>
+            </div>
+          </div>
+          <div class="tool-figure">
+            <img src="https://source.unsplash.com/featured/1200x620/?microphone,studio,recording,podcast&sig=31" alt="Studio recording photograph" style="width:100%; height:260px; object-fit:cover; display:block;">
+          </div>
+        </div>
+      </section>
+
+      <aside class="tool-right">
+        <div class="tool-right__section">
+          <div class="tool-section-title">Voice Input Tool</div>
+          <div class="tool-panel">
+            <h3>Draft Units</h3>
+            <div class="tool-template" style="margin-top:12px;" data-draft-list>
+              <p style="margin:0 0 10px; font-size:12px;">00:15 - 00:45</p>
+              <p style="margin:0; font-size:13px;">"The fundamental shift we're seeing in social architecture revolves around localized hubs of innovation."</p>
+            </div>
+            <div class="tool-template" style="margin-top:10px;">
+              <p style="margin:0 0 10px; font-size:12px;">00:45 - 01:20</p>
+              <p style="margin:0; font-size:13px;">"Sustainability shouldn't be a secondary metric; it must be the core engine of the entire system's design language."</p>
+            </div>
+          </div>
+        </div>
+        <div class="tool-right__section">
+          <div class="tool-section-title">Quick Actions</div>
+          <div class="tool-panel">
+            <div class="tool-card__meta">
+              <button class="tool-action" type="button" data-mute-btn>Mute</button>
+              <button class="tool-action" type="button" data-smart-btn>Smart Format On</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Project Submission - Innovation Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page submission-page" data-page="submission-flow">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">INNOVATION ARCHIVE</a>
+        <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+        <nav class="nav" aria-label="Primary">
+          <a class="is-active" href="index.html">Home</a>
+          <a href="archive.html">Archives</a>
+          <a href="theory.html">Theory</a>
+          <a href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="submission-shell">
+      <section class="submission-board">
+        <div class="submission-board__panel">
+          <div class="submission-brand">Innovation Archive</div>
+          <p class="submission-brand__copy">Turn localized projects into global systemic impact.</p>
+          <div class="submission-board__glow" aria-hidden="true"></div>
+
+          <div class="submission-board__social">
+            <div class="avatars">
+              <img src="https://source.unsplash.com/featured/80x80/?portrait,professional,woman&sig=12" alt="Contributor avatar 1">
+              <img src="https://source.unsplash.com/featured/80x80/?portrait,professional,man&sig=13" alt="Contributor avatar 2">
+              <img src="https://source.unsplash.com/featured/80x80/?portrait,professional,person&sig=14" alt="Contributor avatar 3">
+            </div>
+            <span>2k+ Contributions this Week</span>
+          </div>
+
+          <blockquote>"The simplest way to bring your projects to life with speed and precision."</blockquote>
+        </div>
+
+        <div class="submission-flow">
+          <div class="submission-progress" aria-hidden="true">
+            <span class="is-active"></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <section class="submission-step is-active" data-submission-step-panel="1">
+            <div class="submission-step__eyebrow">Step 1/3</div>
+            <h1>Welcome</h1>
+            <p class="submission-step__copy">Enter your details to access your Project Builder dashboard.</p>
+            <form class="submission-form" data-submission-form="1">
+              <label>
+                <span>Enter your name</span>
+                <div class="input-row input-row--text">
+                  <span class="field-icon field-icon--user" aria-hidden="true"></span>
+                  <input type="text" value="John Doe" placeholder="John Doe">
+                </div>
+              </label>
+              <label>
+                <span>Enter your password</span>
+                <div class="input-row">
+                  <span class="field-icon field-icon--lock" aria-hidden="true"></span>
+                  <input type="password" value="password" placeholder="********">
+                  <button class="icon-btn" type="button" aria-label="Show password">
+                    <span class="field-icon field-icon--eye" aria-hidden="true"></span>
+                  </button>
+                </div>
+              </label>
+              <label class="check-row">
+                <input type="checkbox" checked>
+                <span>Keep me signed in.</span>
+              </label>
+              <button class="btn btn--solid submission-next" type="button" data-step-next="2">Next &rarr;</button>
+            </form>
+            <div class="submission-alt">
+              <span>Or continue with</span>
+            </div>
+            <div class="submission-social">
+              <button type="button"><span class="provider-icon provider-icon--google" aria-hidden="true"></span>Google</button>
+              <button type="button"><span class="provider-icon provider-icon--linkedin" aria-hidden="true"></span>LinkedIn</button>
+            </div>
+            <p class="submission-footer-links">No account? <a href="#">Sign Up here</a></p>
+            <p class="submission-legal">Privacy Policy &middot; Terms of Service</p>
+          </section>
+
+          <section class="submission-step" data-submission-step-panel="2">
+            <div class="submission-step__eyebrow">Step 2/3</div>
+            <h1>Tell us a bit about your project.</h1>
+            <form class="submission-form" data-submission-form="2">
+              <label>
+                <span>Project title.</span>
+                <input type="text" placeholder="Project title">
+              </label>
+              <label>
+                <span>A brief description of your project.</span>
+                <textarea rows="5" placeholder="A brief description of your project."></textarea>
+              </label>
+              <button class="btn btn--solid submission-next" type="button" data-step-next="3">Next &rarr;</button>
+            </form>
+            <p class="submission-legal">Privacy Policy &middot; Terms of Service</p>
+          </section>
+
+          <section class="submission-step" data-submission-step-panel="3">
+            <div class="submission-step__eyebrow">Step 3/3</div>
+            <h1>Perfect!</h1>
+            <p class="submission-step__copy">That's all we need, we will reach out soon with the preliminary report and let you know if we need more details.</p>
+            <p class="submission-step__copy">Please look out for a mail from the SSILab@iitg ID.</p>
+            <button class="btn btn--solid submission-next" type="button" data-step-next="home">Back to Home &rarr;</button>
+            <p class="submission-legal">Privacy Policy &middot; Terms of Service</p>
+          </section>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

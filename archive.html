@@ -1,0 +1,219 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Archive Search - Innovation Archive</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page archive-page" data-page="archive">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html" aria-label="Innovation Archive home">
+          INNOVATION ARCHIVE
+        </a>
+        <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+        <nav class="nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a class="is-active" href="archive.html">Archives</a>
+          <a href="theory.html">Theory</a>
+          <a href="#about">About</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn--accent" href="submission.html?step=1">Submit Your Project</a>
+          <a class="btn btn--accent" href="login.html">Login</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="archive-shell">
+      <div class="container archive-hero">
+        <h1 class="archive-title">Archive Search</h1>
+        <p class="archive-subtitle">Discover social innovation projects through our structured multi-dimensional taxonomy based on the ontological Flower Diagram framework.</p>
+        <div class="archive-divider"></div>
+      </div>
+
+      <div class="container archive-grid">
+        <aside class="filters" aria-label="Archive filters">
+          <section class="filter-section">
+            <div class="filter-head">
+              <div class="filter-index">01</div>
+              <div class="filter-title">Narrative &amp; Context</div>
+            </div>
+            <div class="field">
+              <label for="archiveSearch">Keywords</label>
+              <input id="archiveSearch" name="archiveSearch" type="text" placeholder="Search problem or solution...">
+            </div>
+            <div class="field">
+              <label for="location">Location</label>
+              <input id="location" name="location" type="text" placeholder="City, Region, or Country">
+            </div>
+            <div class="field">
+              <label for="sdg">SDG</label>
+              <select id="sdg" name="sdg">
+                <option>All SDGs</option>
+                <option selected>Clean Water and sanitation</option>
+                <option>Good Health and well-being</option>
+                <option>Sustainable cities</option>
+                <option>Climate Action</option>
+                <option>Affordable and clean energy</option>
+                <option>Responsible consumption</option>
+                <option>Innovation and infrastructure</option>
+                <option>Zero hunger</option>
+              </select>
+            </div>
+            <div class="field">
+              <label>Phase of Project</label>
+              <div class="phase-pills">
+                <button class="pill" type="button" data-phase-pill data-value="">Prompt</button>
+                <button class="pill" type="button" data-phase-pill data-value="Proposal">Proposal</button>
+                <button class="pill is-active" type="button" data-phase-pill data-value="Prototype">Prototype</button>
+                <button class="pill" type="button" data-phase-pill data-value="Sustaining">Sustaining</button>
+                <button class="pill" type="button" data-phase-pill data-value="Scaling">Scaling</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="filter-section">
+            <div class="filter-head">
+              <div class="filter-index">02</div>
+              <div class="filter-title">Demographics &amp; Agents</div>
+            </div>
+            <div class="field">
+              <label for="demographic">Target Demographic</label>
+              <input id="demographic" name="demographic" type="text" placeholder="e.g. Low-income rural youth">
+            </div>
+            <div class="field">
+              <label for="agentType">Agent Type</label>
+              <select id="agentType" name="agentType">
+                <option>Non-Profit</option>
+                <option>Government</option>
+                <option>Social Enterprise</option>
+                <option>Public Sector</option>
+                <option>Cooperative</option>
+                <option>NGO</option>
+              </select>
+            </div>
+          </section>
+
+          <section class="filter-section">
+            <div class="filter-head">
+              <div class="filter-index">03</div>
+              <div class="filter-title">Structural &amp; Financial</div>
+            </div>
+            <div class="field">
+              <label for="teamSize">Team Size</label>
+              <input id="teamSize" name="teamSize" type="range" min="1" max="20" value="1">
+              <div class="range-row"><span>1</span><span>20</span></div>
+            </div>
+            <div class="field">
+              <label>Funding Source</label>
+              <div class="checkbox-grid">
+                <label class="checkbox"><input type="checkbox" name="funding" value="Government"> Government</label>
+                <label class="checkbox"><input type="checkbox" name="funding" value="Foundation"> Foundation</label>
+                <label class="checkbox"><input type="checkbox" name="funding" value="Private"> Private</label>
+                <label class="checkbox"><input type="checkbox" name="funding" value="Crowdfunding"> Crowdfunding</label>
+              </div>
+            </div>
+          </section>
+
+          <section class="filter-section">
+            <div class="filter-head">
+              <div class="filter-index">04</div>
+              <div class="filter-title">Manifestation Medium</div>
+            </div>
+            <div class="chip-group">
+              <button class="chip" type="button" data-medium-pill data-value="">Digital</button>
+              <button class="chip is-active" type="button" data-medium-pill data-value="Physical">Physical</button>
+              <button class="chip" type="button" data-medium-pill data-value="Experiential">Experiential</button>
+              <button class="chip" type="button" data-medium-pill data-value="Organizational">Organizational</button>
+              <button class="chip" type="button" data-medium-pill data-value="Spatial">Spatial</button>
+            </div>
+          </section>
+
+          <button class="btn btn--accent execute" type="button" data-execute-search>Execute Search</button>
+        </aside>
+
+        <section class="results">
+          <div class="results-head">
+            <div class="results-count">
+              <span>Showing</span>
+              <strong data-results-count>2422 Archived Projects</strong>
+            </div>
+            <div class="view-toggle" aria-label="View mode">
+              <button class="toggle-btn is-active" type="button" data-grid-view aria-label="Grid view">◫</button>
+              <button class="toggle-btn" type="button" data-list-view aria-label="List view">☰</button>
+            </div>
+          </div>
+
+          <div class="archive-cards" data-archive-cards></div>
+
+          <div class="pagination" aria-label="Pagination">
+            <button class="page-btn" type="button" data-page-button="prev" aria-label="Previous page">‹</button>
+            <button class="page-btn is-active" type="button" data-page-button="1">1</button>
+            <button class="page-btn" type="button" data-page-button="2">2</button>
+            <button class="page-btn" type="button" data-page-button="3">3</button>
+            <button class="page-btn" type="button" data-page-button="next" aria-label="Next page">›</button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer" id="about">
+      <div class="container footer-main">
+        <div>
+          <div class="brand footer-brand">
+            <span>INNOVATION</span><span>ARCHIVE</span>
+          </div>
+          <div class="footer-group" style="margin-top: 28px;">
+            <h3>Office (Ind)</h3>
+            <p>SSI LAB, Floor 3<br> IIT Guwahati, North Guwahati<br> India, 781014</p>
+            <h3>Connect</h3>
+            <p>+91 (0) 20 7946 0122<br> hello@innovationarchive.org</p>
+          </div>
+        </div>
+        <div class="footer-group">
+          <h3>Services</h3>
+          <p>Strategic Design<br>Impact Audit<br>Urban Research<br>Ecology Simulation</p>
+        </div>
+        <div class="footer-group">
+          <h3>Network</h3>
+          <p>LinkedIn<br>Are.na<br>Instagram</p>
+        </div>
+        <div class="footer-group footer-newsletter">
+          <h3>Quarterly Report</h3>
+          <p>Curated insights of our platform delivered straight to your inbox.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Email Address" aria-label="Footer email address">
+            <button class="btn btn--accent" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container footer-bottom__inner">
+          <span>© 2024 Social Innovation Project. Architecting change through editorial precision.</span>
+          <span>Privacy</span>
+          <span>Terms</span>
+          <span>Cookies</span>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal" data-modal aria-hidden="true">
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-label="Project details">
+        <img data-modal-image alt="">
+        <div class="modal-body">
+          <div class="modal-actions">
+            <span class="tag tag--dark" data-modal-tag>Project</span>
+            <button class="btn btn--ghost" type="button" data-modal-close>Close</button>
+          </div>
+          <h3 class="project-title" data-modal-title></h3>
+          <p class="project-copy" data-modal-copy></p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
+

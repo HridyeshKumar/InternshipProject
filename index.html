@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Innovation Archive</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="responsive.css">
+
+<script defer src="app.js"></script>
+</head>
+
+<body data-page="home">
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html">INNOVATION ARCHIVE</a>
+
+    <button class="mobile-toggle" aria-label="Menu">&#9776;</button>
+
+    <nav class="nav">
+      <a class="is-active" href="index.html">Home</a>
+      <a href="archive.html">Archives</a>
+      <a href="theory.html">Theory</a>
+      <a href="#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn--accent" href="submission.html?step=1">SUBMIT YOUR PROJECT</a>
+      <a class="btn btn--accent" href="login.html">LOGIN</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="home-hero">
+    <div class="container home-hero__inner">
+      <div class="home-hero__copy">
+        <h1>
+          ARCHITECTING REAL
+          <br>
+          CHANGE THROUGH
+          <br>
+          <span>SOCIAL INNOVATION</span>
+        </h1>
+
+        <p class="hero-kicker">
+          Establishing the professional evidence-loop needed to turn localized projects into global systemic impact.
+        </p>
+
+        <form class="search-bar" data-home-search>
+          <label class="search-field">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"></circle>
+              <path d="M16.5 16.5L21 21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+            </svg>
+            <input type="search" name="query" placeholder="Search archive by keyword, region, or impact area..." aria-label="Search archive">
+          </label>
+
+          <label class="select-field">
+            <select name="geography" aria-label="Geography">
+              <option value="" selected>Geography</option>
+              <option value="Asia">Asia</option>
+              <option value="Africa">Africa</option>
+              <option value="Latin America">Latin America</option>
+              <option value="Europe">Europe</option>
+            </select>
+          </label>
+
+          <label class="select-field">
+            <select name="sdg" aria-label="SDG Type">
+              <option value="" selected>SDG Type</option>
+              <option value="Clean Water and sanitation">Clean Water and sanitation</option>
+              <option value="Good Health and well-being">Good Health and well-being</option>
+              <option value="Climate Action">Climate Action</option>
+            </select>
+          </label>
+
+          <button class="search-submit" type="submit">EXPLORE ARCHIVE</button>
+        </form>
+
+        <a class="hero-explore" href="#phases">
+          <span class="arrow">&#8595;</span>
+          EXPLORE MORE
+        </a>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="phases" class="home-phases">
+    <div class="container">
+      <div class="phase-grid">
+        <article class="phase-card">
+          <div class="phase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M7 17h10M8 14h8M9 11h6M10 8h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              <circle cx="12" cy="5" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <div class="phase-label">PHASE 01</div>
+          <h3>Curation &amp; Selection</h3>
+          <p>Rigorous vetting process identifying grassroots initiatives with proven scalability and long-term systemic impact potential.</p>
+        </article>
+
+        <article class="phase-card">
+          <div class="phase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 4l3 6 6 3-6 3-3 6-3-6-6-3 6-3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="phase-label">PHASE 02</div>
+          <h3>Reviewing and Certification</h3>
+          <p>Translating messy real-world success into structured architectural blueprints ready for adaptation across different geographies.</p>
+        </article>
+
+        <article class="phase-card">
+          <div class="phase-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24">
+              <path d="M6 16.5c3-1.5 4.5-5 6-8.5 1 2.5 2 4 3.5 5.5 1.2 1.2 2.6 1.7 4.5 1.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M16.5 5.5h2.8v2.8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="phase-label">PHASE 03</div>
+          <h3>Implementation</h3>
+          <p>Connecting changemakers with the technical knowledge and network required to launch localized versions of archived innovations.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="featured">
+    <div class="container">
+      <div class="section-heading">
+        <div>
+          <span>Featured Prototypes</span>
+          <h2>Current high-impact blueprints actively being replicated within the network.</h2>
+        </div>
+        <a href="archive.html">VIEW ALL COLLECTIONS <span aria-hidden="true">&#8594;</span></a>
+      </div>
+
+      <div class="featured-grid">
+        <article class="project-card project-card--large">
+          <button class="project-card__media" data-open-project="eco" type="button" aria-label="Open Eco-Modular Habitation Units">
+            <img data-project-image="eco" data-seed="0" alt="Eco-Modular Habitation Units">
+          </button>
+          <div class="project-card__content">
+            <div class="tag-row">
+              <span class="tag tag--lime">SUSTAINABILITY</span>
+              <span class="tag tag--dark">HIGH IMPACT</span>
+            </div>
+            <h3>Eco-Modular Habitation Units</h3>
+            <p>A blueprint for rapid-deployment sustainable housing utilizing local biocomposites and circular waste systems.</p>
+            <div class="card-divider"></div>
+            <div class="project-footer">
+              <span>BLUEPRINT V4.2</span>
+                <span class="circle-btn" aria-hidden="true">&#8599;</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="featured-stack">
+          <article class="project-card project-card--split">
+            <button class="project-card__media" data-open-project="microgrid" type="button" aria-label="Open Peer-to-Peer Microgrids">
+              <img data-project-image="microgrid" data-seed="1" alt="Peer-to-Peer Microgrids">
+            </button>
+            <div class="project-card__content">
+              <div class="tag-row">
+                <span class="tag tag--warm">FINANCE</span>
+              </div>
+              <h3>Peer-to-Peer Microgrids</h3>
+              <p>Decentralized energy trading platform for rural off-grid communities.</p>
+              <div class="project-footer project-footer--stack">
+                <span>READ CASE STUDY</span>
+                <span class="circle-btn" aria-hidden="true">&#8594;</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card--split project-card--reverse">
+            <div class="project-card__content">
+              <div class="tag-row">
+                <span class="tag tag--cool">EDUCATION</span>
+              </div>
+              <h3>Open-Source MedTech</h3>
+              <p>Low-cost diagnostic tools manufactured using 3D printing and open hardware.</p>
+              <div class="project-footer project-footer--stack">
+                <span>READ CASE STUDY</span>
+                <span class="circle-btn" aria-hidden="true">&#8594;</span>
+              </div>
+            </div>
+            <button class="project-card__media" data-open-project="medtech" type="button" aria-label="Open Open-Source MedTech">
+              <img data-project-image="medtech" data-seed="2" alt="Open-Source MedTech">
+            </button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="container faq-inner">
+      <div class="section-heading section-heading--center">
+        <div>
+          <h2>Frequently Asked<br>Questions</h2>
+        </div>
+      </div>
+
+      <div class="faq-layout">
+        <div class="faq-list">
+          <article class="faq-item is-open" data-faq-item>
+            <button class="faq-question" aria-expanded="true" type="button">
+              <span>How can I submit an innovation to the archive?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">Use the Submit Your Project flow. It guides you through project details, stage, and supporting material before review.</div>
+          </article>
+
+          <article class="faq-item" data-faq-item>
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>Are the projects free to use?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">The archive is designed for learning and replication. Each project page describes access expectations and any required attribution.</div>
+          </article>
+
+          <article class="faq-item" data-faq-item>
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>How do you measure "Social Innovations"?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">We evaluate impact potential, reproducibility, community adoption, and whether the method can be adapted across geographies.</div>
+          </article>
+
+          <article class="faq-item" data-faq-item>
+            <button class="faq-question" aria-expanded="false" type="button">
+              <span>Can I volunteer as a Reviewer?</span>
+              <span aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer">Yes. Connect through the tools hub after login and submit your reviewer profile for consideration.</div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-box">
+        <div class="newsletter-copy">
+          <h2>Interested in Reading<br>Often ?</h2>
+          <p>Receive monthly deep-dives into emerging innovation blueprints and systemic change methodologies.</p>
+        </div>
+
+        <form class="newsletter-form" action="#">
+          <input type="email" placeholder="email@example.com" aria-label="Email address">
+          <button type="submit">SUBSCRIBE</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="about">
+  <div class="container footer-main">
+    <div class="footer-branding">
+      <div class="footer-brand">INNOVATION<br>ARCHIVE</div>
+      <h4>OFFICE (IND)</h4>
+      <p>SSI LAB, Floor 3<br>IIT Guwahati, North Guwahati<br>India, 781014</p>
+      <h4>CONNECT</h4>
+      <p>+91 (0) 20 7946 0122<br>hello@innovationarchive.org</p>
+    </div>
+
+    <div class="footer-group">
+      <h4>SERVICES</h4>
+      <p>Strategic Design</p>
+      <p>Impact Audit</p>
+      <p>Urban Research</p>
+      <p>Ecology Simulation</p>
+    </div>
+
+    <div class="footer-group">
+      <h4>NETWORK</h4>
+      <p>LinkedIn</p>
+      <p>Are.na</p>
+      <p>Instagram</p>
+    </div>
+
+    <div class="footer-group footer-group--report">
+      <h4>QUARTERLY REPORT</h4>
+      <p>Curated insights delivered straight to your inbox.</p>
+      <form class="newsletter-form footer-form" action="#">
+        <input type="email" placeholder="EMAIL ADDRESS" aria-label="Email address">
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom__inner">
+      <span>&copy; 2024 SOCIAL INNOVATION PROJECT. ARCHITECTING CHANGE THROUGH EDITORIAL PRECISION.</span>
+      <div>
+        <span>PRIVACY</span>
+        <span>TERMS</span>
+        <span>COOKIES</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="project-modal" data-modal aria-hidden="true">
+  <div class="project-modal__panel" role="dialog" aria-modal="true">
+    <button class="project-modal__close" type="button" data-modal-close aria-label="Close">&times;</button>
+    <img data-modal-image alt="">
+    <div class="project-modal__body">
+      <span data-modal-tag></span>
+      <h3 data-modal-title></h3>
+      <p data-modal-copy></p>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

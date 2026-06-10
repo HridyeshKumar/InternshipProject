@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Add Section - Innovation Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page tools-page" data-page="tool-add">
+    <div class="tool-modal">
+      <div class="tool-modal__panel">
+        <div class="tool-modal__header">
+          <div>
+            <h1>Add Section</h1>
+            <p>Choose a pre-made template to expand your linear project flow.</p>
+            <p class="tool-suggestion-status" data-selected-template>Hero with Text</p>
+          </div>
+          <a class="btn btn--ghost" href="builder-review.html">Close</a>
+        </div>
+
+        <div class="tool-card-grid">
+          <button class="tool-template tool-card-select" type="button" data-template-card="Hero with Text">
+            <div class="tool-template__art"></div>
+            <div class="tool-template__title"><span>Hero with Text</span><span>&rarr;</span></div>
+          </button>
+          <button class="tool-template tool-card-select" type="button" data-template-card="Two-Column Image & Text">
+            <div class="tool-template__art" style="background: linear-gradient(135deg, #ffffff, #ededed);"></div>
+            <div class="tool-template__title"><span>Two-Column Image & Text</span><span>&#10003;</span></div>
+          </button>
+          <button class="tool-template tool-card-select" type="button" data-template-card="Project Metadata Grid">
+            <div class="tool-template__art" style="background: linear-gradient(135deg, #f8f8f8, #dfead2);"></div>
+            <div class="tool-template__title"><span>Project Metadata Grid</span><span>&rarr;</span></div>
+          </button>
+          <button class="tool-template tool-card-select" type="button" data-template-card="Impact Statement">
+            <div class="tool-template__art" style="background: linear-gradient(135deg, #fff, #f4fce6);"></div>
+            <div class="tool-template__title"><span>Impact Statement</span><span>&rarr;</span></div>
+          </button>
+        </div>
+
+        <div class="tool-modal__footer">
+          <button class="btn btn--ghost" type="button">Cancel</button>
+          <button class="btn btn--accent" type="button" data-add-selected>Add Selected</button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

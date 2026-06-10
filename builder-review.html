@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Builder Review - Innovation Archive</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page tools-page" data-page="tool-review">
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="tools.html">INNOVATION ARCHIVE</a>
+        <nav class="nav" aria-label="Primary">
+          <a class="is-active" href="builder-review.html">Builder</a>
+          <a href="tools.html">Library</a>
+          <a href="builder-transcription.html">Collaborators</a>
+        </nav>
+        <div class="header-actions">
+          <a class="btn btn--accent" href="tools.html">Submit</a>
+        </div>
+      </div>
+    </header>
+
+    <main class="tools-grid">
+      <aside class="tool-aside">
+        <div class="tool-brand">PROJECT NAME</div>
+        <div class="tool-project">Homepage Draft v2</div>
+        <ul class="tool-sidebar-nav">
+          <li class="is-active">Make</li>
+          <li>Timeline</li>
+          <li>Files</li>
+          <li>Versions</li>
+        </ul>
+        <div class="tool-collaborator" style="margin-top: auto;">
+          <img src="https://source.unsplash.com/featured/80x80/?portrait,woman,professional&sig=12" alt="Sarah Chen portrait">
+          <div class="tool-collaborator__meta">
+            <strong>Sarah Chen</strong>
+            <span>Project Owner</span>
+          </div>
+        </div>
+        <div class="tool-collaborator">
+          <img src="https://source.unsplash.com/featured/80x80/?portrait,man,professional&sig=32" alt="Marcus Thorne portrait">
+          <div class="tool-collaborator__meta">
+            <strong>Marcus Thorne</strong>
+            <span>Review</span>
+          </div>
+        </div>
+      </aside>
+
+      <section class="tool-main">
+        <div class="tool-toolbar" aria-label="Editor toolbar">
+          <div class="tool-tool">T</div>
+          <div class="tool-tool">&#9776;</div>
+          <div class="tool-tool">I</div>
+          <div class="tool-tool">&#9633;</div>
+          <div class="tool-tool">&#9654;</div>
+          <div class="tool-tool">&#9675;</div>
+          <div class="tool-tool tool-dot"></div>
+          <div class="tool-tool">Normal</div>
+        </div>
+
+        <div class="tool-workspace__header">
+          <div>
+            <div class="tool-workspace__eyebrow">Active Canvas</div>
+            <h1 class="tool-workspace__title">Homepage Draft v2</h1>
+          </div>
+          <div class="tool-switch">
+            <button class="is-active" type="button">Desktop</button>
+            <button type="button">Mobile</button>
+          </div>
+        </div>
+
+        <div class="tool-canvas">
+          <div>
+            <h2 style="font-size: clamp(40px, 5vw, 72px); line-height: 0.95; margin: 0 0 18px; max-width: 10ch;">The Future of Social Innovation.</h2>
+            <div style="width: 72px; height: 3px; background: #768100; margin: 28px 0 42px;"></div>
+            <div style="display:grid; grid-template-columns: 120px minmax(0, 1fr); gap: 28px; align-items:start;">
+              <div style="font-size: 10px; letter-spacing: 0.28em; color:#b2b2b2; text-transform:uppercase;">Context - 01</div>
+              <div style="font-size: 15px; line-height: 1.7; color:#666;">
+                We are entering a new era where <span style="text-decoration: line-through; color:#c9c9c9;">technology and empathy</span> <mark style="background:#d5fb00;">collaborative intelligence and human empathy</mark> converge.
+              </div>
+            </div>
+          </div>
+          <div class="tool-panel" data-suggestion-card data-status="pending">
+            <p class="tool-section-title">Pending suggestion</p>
+            <p class="tool-suggestion-status" data-suggestion-status>Pending</p>
+            <h3>Collaborative intelligence note</h3>
+            <p>Sarah suggested a more specific line about the tech side. Collaborative intelligence fits our voice better.</p>
+            <div class="tool-card__meta">
+              <button class="tool-action" type="button" data-suggestion-action="accept">Accept</button>
+              <button class="tool-action" type="button" data-suggestion-action="decline">Decline</button>
+            </div>
+          </div>
+          <div class="tool-figure">
+            <img src="https://source.unsplash.com/featured/1200x760/?modern-office,editorial-workspace,architecture&sig=11" alt="Workspace photograph" style="width:100%; height:340px; object-fit:cover; display:block;">
+          </div>
+        </div>
+      </section>
+
+      <aside class="tool-right">
+        <div class="tool-right__section">
+          <div class="tool-section-title">Builder</div>
+          <div class="tool-switch">
+            <button class="is-active" type="button">Editorial</button>
+            <button type="button">Grid</button>
+          </div>
+        </div>
+        <div class="tool-right__section">
+          <p class="tool-section-title">Typography</p>
+          <div class="tool-panel"><h3>Manrope (Sans)</h3><p>Shared type system for all editorial screens.</p></div>
+        </div>
+        <div class="tool-right__section">
+          <p class="tool-section-title">Collaboration</p>
+          <div class="tool-panel" data-suggestion-card data-status="pending">
+            <p class="tool-suggestion-status" data-suggestion-status>Pending</p>
+            <p><strong>SARAH CHEN</strong></p>
+            <p>Great header, but can we try a bolder font-weight for the second line?</p>
+            <div class="tool-card__meta">
+              <button class="tool-action" type="button" data-suggestion-action="accept">Reply</button>
+              <button class="tool-action" type="button" data-suggestion-action="decline">Resolve</button>
+            </div>
+          </div>
+        </div>
+        <div class="tool-right__section">
+          <p class="tool-section-title">Canvas status</p>
+          <div class="tool-panel">
+            <p>Elements: 42</p>
+            <p>SEO Score: 88/100</p>
+          </div>
+        </div>
+      </aside>
+    </main>
+  </body>
+</html>
